@@ -1,0 +1,19 @@
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets/
+credentials/
+*_cred.json
+flows_cred.json
+
+# Build and editor files
+build/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/
