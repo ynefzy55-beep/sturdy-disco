@@ -1,0 +1,7 @@
+{
+  "fPort": 1,
+  "bytes_hex": "00FC31FFD1FEFF00",
+  "object": { "bpm": 0, "x_mg": -975, "y_mg": -47, "z_mg": -257, "movement": false },
+  "radio": { "region": "EU868", "frequency_mhz": 868.5, "data_rate": "DR5 (SF7/BW125)", "rssi_dbm": -100, "snr_db": 11.5, "crc": "CRC_OK" },
+  "note": "Decoded values and radio metadata come from the project report. The hex payload is reconstructed from the decoded values."
+}
