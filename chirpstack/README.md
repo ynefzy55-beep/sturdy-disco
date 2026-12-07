@@ -1,6 +1,6 @@
 # ChirpStack configuration (v4)
 
-## 1. Device profile (`noeud-sante` or any name)
+## 1. Device profile (`noeud-sante` )
 
 - Region: **EU868**
 - MAC version: **LoRaWAN 1.0.4**
